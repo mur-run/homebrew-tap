@@ -2,12 +2,12 @@ class Mur < Formula
   desc "Invisible continuous learning system for AI coding assistants"
   homepage "https://github.com/mur-run/mur"
   license "MIT"
-  version "2.111.0"
+  version "2.112.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/mur-run/mur/releases/download/v2.111.0/mur-aarch64-apple-darwin.tar.gz"
-      sha256 "c57ff6d1248eff70bc39775c659cbbc5d22a6316353f579c8d334e2596d90180"
+      url "https://github.com/mur-run/mur/releases/download/v2.112.0/mur-aarch64-apple-darwin.tar.gz"
+      sha256 "8450f149c88966916f4aec2cd66b78e349391faf3e1521b6cf6cc52a529f1947"
     end
   end
 
